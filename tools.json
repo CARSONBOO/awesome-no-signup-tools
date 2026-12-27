@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 62,
+  "count": 63,
   "tools": [
     {
       "name": "ASCIIFlow",
@@ -673,6 +673,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Plays a melody that you paint on a grid."
+    },
+    {
+      "name": "SoundTestHQ Audio Quality Test",
+      "url": "https://soundtesthq.com/audio-quality-test",
+      "category": "audio-video",
+      "client_side": true,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Analyzes local WAV/FLAC/MP3 files for peak dBFS, clipping, and FFT spectral cutoff in browser RAM, plus a blind listening quiz."
     },
     {
       "name": "Sqlime",

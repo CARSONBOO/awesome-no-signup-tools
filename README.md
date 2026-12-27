@@ -13,7 +13,7 @@ Open the page, do the job, close the tab. Each entry says whether the tool runs 
 
 Rules: free, works without an account or paywall, one entry per domain, no affiliate links. We test every tool by hand and review green pull requests within 48 hours. AI agents: read `AGENTS.md` first.
 
-**62 tools**, 37 of them run on your device. Links last checked on 2026-12-23.
+**63 tools**, 38 of them run on your device. Links last checked on 2026-12-23.
 
 ## Contents
 
@@ -123,6 +123,7 @@ Cut sound and video, and write short tunes.
 
 - [BeepBox](https://www.beepbox.co/) - Writes short chiptunes and stores the song in the link. Runs on your device, [open source](https://github.com/johnnesky/beepbox), tested 2026-12-23.
 - [Song Maker](https://musiclab.chromeexperiments.com/Song-Maker/) - Plays a melody that you paint on a grid. Runs on your device, tested 2026-12-23.
+- [SoundTestHQ Audio Quality Test](https://soundtesthq.com/audio-quality-test) - Analyzes local WAV/FLAC/MP3 files for peak dBFS, clipping, and FFT spectral cutoff in browser RAM, plus a blind listening quiz. Runs on your device, not tested yet.
 
 ## Privacy and Security Checks
 

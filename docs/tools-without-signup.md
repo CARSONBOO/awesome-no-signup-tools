@@ -54,6 +54,7 @@ All tools below did their main task without an account, an email address or a pa
 | [regex101](https://regex101.com/) | Tests a regular expression and explains each part of it. |  |  | yes | 2026-12-23 | ok |
 | [Rust Playground](https://play.rust-lang.org/) | Compiles and runs small Rust programs. |  | [yes](https://github.com/rust-lang/rust-playground) |  | 2026-12-23 | ok |
 | [Song Maker](https://musiclab.chromeexperiments.com/Song-Maker/) | Plays a melody that you paint on a grid. | yes |  |  | 2026-12-23 | ok |
+| [SoundTestHQ Audio Quality Test](https://soundtesthq.com/audio-quality-test) | Analyzes local WAV/FLAC/MP3 files for peak dBFS, clipping, and FFT spectral cutoff in browser RAM, plus a blind listening quiz. | yes |  |  | not yet | unchecked |
 | [Sqlime](https://sqlime.org/) | Runs SQL on a SQLite database in the browser. | yes | [yes](https://github.com/nalgeon/sqlime) |  | 2026-12-23 | ok |
 | [SQLite Viewer](https://inloop.github.io/sqlite-viewer/) | Opens a SQLite file and shows its tables. | yes | [yes](https://github.com/inloop/sqlite-viewer) |  | 2026-12-23 | ok |
 | [Squoosh](https://squoosh.app/) | Compresses and converts an image, with the original and the result side by side. | yes | [yes](https://github.com/GoogleChromeLabs/squoosh) |  | 2026-12-23 | ok |
