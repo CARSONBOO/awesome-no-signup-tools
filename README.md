@@ -13,7 +13,7 @@ Open the page, do the job, close the tab. Each entry says whether the tool runs 
 
 Rules: free, works without an account or paywall, one entry per domain, no affiliate links. We test every tool by hand and review green pull requests within 48 hours. AI agents: read `AGENTS.md` first.
 
-**63 tools**, 38 of them run on your device. Links last checked on 2026-12-23.
+**64 tools**, 38 of them run on your device. Links last checked on 2026-12-23.
 
 ## Contents
 
@@ -73,6 +73,7 @@ Decode, convert, explain and look things up.
 - [IT Tools](https://it-tools.tech/) - Dozens of small tools for hashes, tokens, dates, encoders and converters. Runs on your device, [open source](https://github.com/CorentinTh/it-tools), tested 2026-12-23.
 - [JSON Crack](https://jsoncrack.com/editor) - Shows JSON, YAML, CSV or XML as a graph. Runs on your device, [open source](https://github.com/AykutSarac/jsoncrack.com), tested 2026-12-23.
 - [JWT Debugger](https://www.jwt.io/) - Decodes a JSON Web Token and checks its signature. May send input to a server, tested 2026-12-23.
+- [LocalModel.fit](https://localmodel.kasumi-lab.duckdns.org/) - Free calculator that checks whether an open-weight model fits your machine, with memory breakdowns and shareable fit cards. May send input to a server, not tested yet.
 - [regex101](https://regex101.com/) - Tests a regular expression and explains each part of it. May send input to a server, shows ads, tested 2026-12-23.
 - [Transform](https://transform.tools/) - Converts between JSON, TypeScript, JSX, GraphQL, CSS and other formats. May send input to a server, [open source](https://github.com/ritz078/transform), tested 2026-12-23.
 

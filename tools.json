@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 63,
+  "count": 64,
   "tools": [
     {
       "name": "ASCIIFlow",
@@ -463,6 +463,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Checks grammar and spelling in many languages."
+    },
+    {
+      "name": "LocalModel.fit",
+      "url": "https://localmodel.kasumi-lab.duckdns.org/",
+      "category": "code",
+      "client_side": false,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Free calculator that checks whether an open-weight model fits your machine, with memory breakdowns and shareable fit cards."
     },
     {
       "name": "Mapshaper",

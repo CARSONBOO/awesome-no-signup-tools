@@ -39,6 +39,7 @@ All tools below did their main task without an account, an email address or a pa
 | [JWT Debugger](https://www.jwt.io/) | Decodes a JSON Web Token and checks its signature. |  |  |  | 2026-12-23 | ok |
 | [Kroki](https://kroki.io/) | Draws PlantUML, Graphviz, Mermaid and many other text formats. |  | [yes](https://github.com/yuzutech/kroki) | yes | 2026-12-23 | ok |
 | [LanguageTool](https://languagetool.org/) | Checks grammar and spelling in many languages. |  | [yes](https://github.com/languagetool-org/languagetool) |  | 2026-12-23 | ok |
+| [LocalModel.fit](https://localmodel.kasumi-lab.duckdns.org/) | Free calculator that checks whether an open-weight model fits your machine, with memory breakdowns and shareable fit cards. |  |  |  | not yet | unchecked |
 | [Mapshaper](https://mapshaper.org/) | Simplifies, edits and converts Shapefile, GeoJSON and TopoJSON. | yes | [yes](https://github.com/mbloch/mapshaper) |  | 2026-12-23 | ok |
 | [Markdown Live Preview](https://markdownlivepreview.com/) | Shows the rendered page next to your Markdown. | yes | [yes](https://github.com/tanabe/markdown-live-preview) |  | 2026-12-23 | ok |
 | [Mermaid Live Editor](https://mermaid.live/) | Turns Mermaid text into a diagram while you type. | yes | [yes](https://github.com/mermaid-js/mermaid-live-editor) |  | 2026-12-23 | ok |
