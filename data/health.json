@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "entries": {
     "asciiflow": {
       "state": "ok"
@@ -26,6 +26,9 @@
       "state": "ok"
     },
     "carbon": {
+      "state": "ok"
+    },
+    "color-matching-game-paint-mixer": {
       "state": "ok"
     },
     "compiler-explorer": {
@@ -79,6 +82,13 @@
     "graphviz-online": {
       "state": "ok"
     },
+    "gravel-calculator": {
+      "state": "ok"
+    },
+    "health-vietnam": {
+      "state": "unknown",
+      "note": "no verdict (HTTP 403)"
+    },
     "it-tools": {
       "state": "ok"
     },
@@ -98,6 +108,9 @@
       "state": "ok"
     },
     "languagetool": {
+      "state": "ok"
+    },
+    "localmodel-fit": {
       "state": "ok"
     },
     "mapshaper": {
@@ -142,7 +155,16 @@
     "rust-playground": {
       "state": "ok"
     },
+    "shuttersplit": {
+      "state": "ok"
+    },
+    "sofia-instagram-counter": {
+      "state": "ok"
+    },
     "song-maker": {
+      "state": "ok"
+    },
+    "soundtesthq-audio-quality-test": {
       "state": "ok"
     },
     "sqlime": {
@@ -155,6 +177,9 @@
       "state": "ok"
     },
     "stackedit": {
+      "state": "ok"
+    },
+    "steelflow-ifc-to-excel": {
       "state": "ok"
     },
     "svg-path-editor": {
@@ -184,7 +209,16 @@
     "webaim-contrast-checker": {
       "state": "ok"
     },
+    "whatnot-fee-calculator": {
+      "state": "ok"
+    },
+    "workflow-export-checker": {
+      "state": "ok"
+    },
     "wormhole": {
+      "state": "ok"
+    },
+    "zetrenoid": {
       "state": "ok"
     }
   }

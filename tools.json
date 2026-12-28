@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "count": 73,
   "tools": [
     {
@@ -11,7 +11,7 @@
       "repo": "https://github.com/lewish/asciiflow",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Draws boxes, lines and arrows as plain text characters."
@@ -25,7 +25,7 @@
       "repo": "https://github.com/fkling/astexplorer",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shows the syntax tree that a parser makes from your code."
@@ -39,7 +39,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Suggests clean drawings that match your rough sketch."
@@ -53,7 +53,7 @@
       "repo": "https://github.com/babel/website",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shows what Babel makes of your JavaScript."
@@ -67,7 +67,7 @@
       "repo": "https://github.com/johnnesky/beepbox",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Writes short chiptunes and stores the song in the link."
@@ -81,7 +81,7 @@
       "repo": "https://github.com/alam00000/bentopdf",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Merges, splits, compresses and converts PDF files on your device."
@@ -95,7 +95,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Makes random passwords and passphrases."
@@ -109,7 +109,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shows what your browser gives away, such as its canvas fingerprint."
@@ -123,7 +123,7 @@
       "repo": "https://github.com/carbon-app/carbon",
       "ads": true,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Turns source code into a picture."
@@ -137,8 +137,8 @@
       "repo": null,
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Mixes six pigments with a 10-band Kubelka-Munk model and solves any Hex color into paint tube ratios in the browser."
     },
@@ -151,7 +151,7 @@
       "repo": "https://github.com/compiler-explorer/compiler-explorer",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Compiles code in many languages and shows the assembly."
@@ -165,7 +165,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Explains a cron schedule in plain English."
@@ -179,7 +179,7 @@
       "repo": null,
       "ads": true,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Builds a gradient and gives you the CSS."
@@ -193,7 +193,7 @@
       "repo": "https://github.com/LeaVerou/cubic-bezier",
       "ads": true,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shapes and compares CSS easing curves."
@@ -207,7 +207,7 @@
       "repo": "https://github.com/gchq/CyberChef",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Encodes, decodes, encrypts, compresses and parses data in steps."
@@ -221,7 +221,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Draws graphs of functions and tables."
@@ -235,7 +235,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Compares two texts, images or documents."
@@ -249,7 +249,7 @@
       "repo": "https://github.com/joemccann/dillinger",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Markdown editor with a live preview and export."
@@ -263,7 +263,7 @@
       "repo": "https://github.com/jgraph/drawio",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Editor for flowcharts, UML and network plans that saves to your own files."
@@ -277,7 +277,7 @@
       "repo": "https://github.com/duckdb/duckdb-wasm",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Runs DuckDB in the browser, also on your own CSV and Parquet files."
@@ -291,7 +291,7 @@
       "repo": "https://github.com/excalidraw/excalidraw",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Whiteboard with a hand-drawn look for sketches and diagrams."
@@ -305,7 +305,7 @@
       "repo": "https://github.com/idank/explainshell",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Explains each part of a shell command from its manual page."
@@ -319,7 +319,7 @@
       "repo": "https://github.com/kern/filepizza",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Sends a file from your open browser tab to another one by link."
@@ -333,7 +333,7 @@
       "repo": null,
       "ads": true,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Algebra, geometry, 3D and statistics in one calculator."
@@ -347,7 +347,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Makes SVG waves for the edge of a page section."
@@ -361,7 +361,7 @@
       "repo": "https://github.com/golang/playground",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Compiles and runs small Go programs."
@@ -375,7 +375,7 @@
       "repo": "https://github.com/dreampuf/GraphvizOnline",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Draws a graph from DOT text."
@@ -389,8 +389,8 @@
       "repo": "https://github.com/KEithwy1030/gravel-calculator",
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Tons, cubic yards and bags of gravel for a driveway, path or patio, from area and depth."
     },
@@ -403,8 +403,8 @@
       "repo": null,
       "ads": true,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "unknown",
       "maintainer": false,
       "blurb": "Clinical and nutrition calculators with the formula behind each result; the optional lab report scan uploads a photo."
     },
@@ -417,7 +417,7 @@
       "repo": "https://github.com/CorentinTh/it-tools",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Dozens of small tools for hashes, tokens, dates, encoders and converters."
@@ -431,7 +431,7 @@
       "repo": "https://github.com/jqlang/playground",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Runs a jq filter on your JSON."
@@ -445,7 +445,7 @@
       "repo": "https://github.com/1j01/jspaint",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "A copy of the classic MS Paint."
@@ -459,7 +459,7 @@
       "repo": "https://github.com/AykutSarac/jsoncrack.com",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shows JSON, YAML, CSV or XML as a graph."
@@ -473,7 +473,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Decodes a JSON Web Token and checks its signature."
@@ -487,7 +487,7 @@
       "repo": "https://github.com/yuzutech/kroki",
       "ads": true,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Draws PlantUML, Graphviz, Mermaid and many other text formats."
@@ -501,7 +501,7 @@
       "repo": "https://github.com/languagetool-org/languagetool",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Checks grammar and spelling in many languages."
@@ -515,8 +515,8 @@
       "repo": null,
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Free calculator that checks whether an open-weight model fits your machine, with memory breakdowns and shareable fit cards."
     },
@@ -529,7 +529,7 @@
       "repo": "https://github.com/mbloch/mapshaper",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Simplifies, edits and converts Shapefile, GeoJSON and TopoJSON."
@@ -543,7 +543,7 @@
       "repo": "https://github.com/tanabe/markdown-live-preview",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shows the rendered page next to your Markdown."
@@ -557,7 +557,7 @@
       "repo": "https://github.com/mermaid-js/mermaid-live-editor",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Turns Mermaid text into a diagram while you type."
@@ -571,7 +571,7 @@
       "repo": "https://github.com/viliusle/miniPaint",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Image editor with layers, filters and the usual drawing tools."
@@ -585,7 +585,7 @@
       "repo": "https://github.com/evilmartians/oklch-picker",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Picks a color in the OKLCH space and converts it to other formats."
@@ -599,7 +599,7 @@
       "repo": "https://github.com/tyrasd/overpass-turbo",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Queries OpenStreetMap and shows the result on a map."
@@ -613,7 +613,7 @@
       "repo": "https://github.com/processing/p5.js-web-editor",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Writes and runs p5.js sketches; an account is only needed to save them."
@@ -627,7 +627,7 @@
       "repo": "https://github.com/schlagmichdoch/PairDrop",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Sends files between devices on the same network, or through a room code."
@@ -641,7 +641,7 @@
       "repo": "https://github.com/mozilla/pdf.js",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Opens a PDF file from your computer in the browser."
@@ -655,7 +655,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Runs code step by step and draws the variables and objects."
@@ -669,7 +669,7 @@
       "repo": "https://github.com/rawgraphs/rawgraphs-app",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Makes less common chart types from a table you paste."
@@ -683,7 +683,7 @@
       "repo": "https://github.com/raycast/ray-so",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Turns code into a picture with a window frame and a background."
@@ -697,7 +697,7 @@
       "repo": null,
       "ads": true,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Tests a regular expression and explains each part of it."
@@ -711,7 +711,7 @@
       "repo": "https://github.com/rust-lang/rust-playground",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Compiles and runs small Rust programs."
@@ -725,8 +725,8 @@
       "repo": "https://github.com/kkm6744/shutter-split",
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Compares two images with a draggable divider and exports the comparison as an interactive HTML file that opens offline."
     },
@@ -739,8 +739,8 @@
       "repo": null,
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Counts characters, hashtags and mentions against Instagram caption limits in the browser."
     },
@@ -753,7 +753,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Plays a melody that you paint on a grid."
@@ -767,8 +767,8 @@
       "repo": null,
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Analyzes local WAV/FLAC/MP3 files for peak dBFS, clipping, and FFT spectral cutoff in browser RAM, plus a blind listening quiz."
     },
@@ -781,7 +781,7 @@
       "repo": "https://github.com/nalgeon/sqlime",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Runs SQL on a SQLite database in the browser."
@@ -795,7 +795,7 @@
       "repo": "https://github.com/inloop/sqlite-viewer",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Opens a SQLite file and shows its tables."
@@ -809,7 +809,7 @@
       "repo": "https://github.com/GoogleChromeLabs/squoosh",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Compresses and converts an image, with the original and the result side by side."
@@ -823,7 +823,7 @@
       "repo": "https://github.com/benweet/stackedit",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Markdown editor with a live preview that keeps files in the browser."
@@ -837,8 +837,8 @@
       "repo": null,
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Turns an IFC model of a steel structure into an Excel list of profiles, lengths, counts and weights in the browser."
     },
@@ -851,7 +851,7 @@
       "repo": "https://github.com/Yqnn/svg-path-editor",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Edits an SVG path by dragging its points or changing its commands."
@@ -865,7 +865,7 @@
       "repo": "https://github.com/jakearchibald/svgomg",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shrinks SVG files, with a switch for each optimization."
@@ -879,7 +879,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Whiteboard that opens at once; an account is only needed to share."
@@ -893,7 +893,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shares a file straight from your device while the page stays open."
@@ -907,7 +907,7 @@
       "repo": "https://github.com/ritz078/transform",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Converts between JSON, TypeScript, JSX, GraphQL, CSS and other formats."
@@ -921,7 +921,7 @@
       "repo": "https://github.com/microsoft/TypeScript-Website",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Checks and runs TypeScript, and shows the JavaScript it becomes."
@@ -935,7 +935,7 @@
       "repo": "https://github.com/VERT-sh/VERT",
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Converts images, audio and documents on your device; video goes to a server."
@@ -949,7 +949,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Checks a file, link or domain with many antivirus engines."
@@ -963,7 +963,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Checks text and background colors against the WCAG contrast levels."
@@ -977,8 +977,8 @@
       "repo": "https://github.com/KEithwy1030/whatnot-fee-calculator",
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Works out Whatnot seller fees, payout and break-even price by category and tier."
     },
@@ -991,8 +991,8 @@
       "repo": null,
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Lists what each workflow in a Pipedream export needs before it can run somewhere else."
     },
@@ -1005,7 +1005,7 @@
       "repo": null,
       "ads": false,
       "tested": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-28",
       "health": "ok",
       "maintainer": false,
       "blurb": "Shares an encrypted file by link for up to a day."
@@ -1019,8 +1019,8 @@
       "repo": null,
       "ads": false,
       "tested": null,
-      "checked": "2026-12-23",
-      "health": "unchecked",
+      "checked": "2026-12-28",
+      "health": "ok",
       "maintainer": false,
       "blurb": "Cleans, validates, merges and converts CSV, Excel, JSONL, Parquet and SQLite files; some tools run on the server."
     }

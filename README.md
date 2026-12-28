@@ -13,7 +13,7 @@ Open the page, do the job, close the tab. Each entry says whether the tool runs 
 
 Rules: free, works without an account or paywall, one entry per domain, no affiliate links. We test every tool by hand and review green pull requests within 48 hours. AI agents: read `AGENTS.md` first.
 
-**73 tools**, 45 of them run on your device. Links last checked on 2026-12-23.
+**73 tools**, 45 of them run on your device. Links last checked on 2026-12-28.
 
 ## Contents
 
