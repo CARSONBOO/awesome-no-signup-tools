@@ -13,7 +13,7 @@ Open the page, do the job, close the tab. Each entry says whether the tool runs 
 
 Rules: free, works without an account or paywall, one entry per domain, no affiliate links. We test every tool by hand and review green pull requests within 48 hours. AI agents: read `AGENTS.md` first.
 
-**66 tools**, 38 of them run on your device. Links last checked on 2026-12-23.
+**73 tools**, 45 of them run on your device. Links last checked on 2026-12-23.
 
 ## Contents
 
@@ -37,6 +37,7 @@ Draw, edit and shrink pictures and icons.
 
 - [JS Paint](https://jspaint.app/) - A copy of the classic MS Paint. Runs on your device, [open source](https://github.com/1j01/jspaint), tested 2026-12-23.
 - [miniPaint](https://viliusle.github.io/miniPaint/) - Image editor with layers, filters and the usual drawing tools. Runs on your device, [open source](https://github.com/viliusle/miniPaint), tested 2026-12-23.
+- [ShutterSplit](https://kkm6744.github.io/shutter-split/) - Compares two images with a draggable divider and exports the comparison as an interactive HTML file that opens offline. Runs on your device, [open source](https://github.com/kkm6744/shutter-split), not tested yet.
 - [Squoosh](https://squoosh.app/) - Compresses and converts an image, with the original and the result side by side. Runs on your device, [open source](https://github.com/GoogleChromeLabs/squoosh), tested 2026-12-23.
 - [SVG Path Editor](https://yqnn.github.io/svg-path-editor/) - Edits an SVG path by dragging its points or changing its commands. Runs on your device, [open source](https://github.com/Yqnn/svg-path-editor), tested 2026-12-23.
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) - Shrinks SVG files, with a switch for each optimization. Runs on your device, [open source](https://github.com/jakearchibald/svgomg), tested 2026-12-23.
@@ -47,6 +48,7 @@ Open, merge, split and convert files.
 
 - [BentoPDF](https://www.bentopdf.com/) - Merges, splits, compresses and converts PDF files on your device. Runs on your device, [open source](https://github.com/alam00000/bentopdf), tested 2026-12-23.
 - [PDF.js Viewer](https://mozilla.github.io/pdf.js/web/viewer.html) - Opens a PDF file from your computer in the browser. Runs on your device, [open source](https://github.com/mozilla/pdf.js), tested 2026-12-23.
+- [SteelFlow IFC to Excel](https://ultratechai.net/steelflow/ifc-to-excel/) - Turns an IFC model of a steel structure into an Excel list of profiles, lengths, counts and weights in the browser. Runs on your device, not tested yet.
 - [VERT](https://vert.sh/) - Converts images, audio and documents on your device; video goes to a server. May send input to a server, [open source](https://github.com/VERT-sh/VERT), tested 2026-12-23.
 
 ## Diagrams and Whiteboards
@@ -76,6 +78,7 @@ Decode, convert, explain and look things up.
 - [LocalModel.fit](https://localmodel.kasumi-lab.duckdns.org/) - Free calculator that checks whether an open-weight model fits your machine, with memory breakdowns and shareable fit cards. May send input to a server, not tested yet.
 - [regex101](https://regex101.com/) - Tests a regular expression and explains each part of it. May send input to a server, shows ads, tested 2026-12-23.
 - [Transform](https://transform.tools/) - Converts between JSON, TypeScript, JSX, GraphQL, CSS and other formats. May send input to a server, [open source](https://github.com/ritz078/transform), tested 2026-12-23.
+- [Workflow Export Checker](https://traqxsoftware.com/pipedream-workflows-shutdown) - Lists what each workflow in a Pipedream export needs before it can run somewhere else. Runs on your device, not tested yet.
 
 ## Code Playgrounds
 
@@ -102,6 +105,7 @@ Write Markdown, compare texts and send files.
 - [LanguageTool](https://languagetool.org/) - Checks grammar and spelling in many languages. May send input to a server, [open source](https://github.com/languagetool-org/languagetool), tested 2026-12-23.
 - [Markdown Live Preview](https://markdownlivepreview.com/) - Shows the rendered page next to your Markdown. Runs on your device, [open source](https://github.com/tanabe/markdown-live-preview), tested 2026-12-23.
 - [PairDrop](https://pairdrop.net/) - Sends files between devices on the same network, or through a room code. May send input to a server, [open source](https://github.com/schlagmichdoch/PairDrop), tested 2026-12-23.
+- [Sofia Instagram Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) - Counts characters, hashtags and mentions against Instagram caption limits in the browser. Runs on your device, not tested yet.
 - [StackEdit](https://stackedit.io/app) - Markdown editor with a live preview that keeps files in the browser. Runs on your device, [open source](https://github.com/benweet/stackedit), tested 2026-12-23.
 - [ToffeeShare](https://toffeeshare.com/) - Shares a file straight from your device while the page stays open. May send input to a server, tested 2026-12-23.
 - [Wormhole](https://wormhole.app/) - Shares an encrypted file by link for up to a day. May send input to a server, tested 2026-12-23.
@@ -111,6 +115,7 @@ Write Markdown, compare texts and send files.
 Pick colors, shape curves and copy the CSS.
 
 - [Carbon](https://carbon.now.sh/) - Turns source code into a picture. May send input to a server, [open source](https://github.com/carbon-app/carbon), shows ads, tested 2026-12-23.
+- [Color Matching Game Paint Mixer](https://colormatchinggame.io/paint-mixing-game) - Mixes six pigments with a 10-band Kubelka-Munk model and solves any Hex color into paint tube ratios in the browser. Runs on your device, not tested yet.
 - [CSS Gradient](https://cssgradient.io/) - Builds a gradient and gives you the CSS. Runs on your device, shows ads, tested 2026-12-23.
 - [Cubic Bezier](https://cubic-bezier.com/) - Shapes and compares CSS easing curves. Runs on your device, [open source](https://github.com/LeaVerou/cubic-bezier), shows ads, tested 2026-12-23.
 - [Get Waves](https://getwaves.io/) - Makes SVG waves for the edge of a page section. Runs on your device, tested 2026-12-23.
@@ -140,11 +145,13 @@ Plot functions, open data files and draw on maps.
 
 - [Desmos Graphing Calculator](https://www.desmos.com/calculator) - Draws graphs of functions and tables. Runs on your device, tested 2026-12-23.
 - [GeoGebra Calculator](https://www.geogebra.org/calculator) - Algebra, geometry, 3D and statistics in one calculator. Runs on your device, shows ads, tested 2026-12-23.
+- [Gravel Calculator](https://gravel-calculator-six.vercel.app/) - Tons, cubic yards and bags of gravel for a driveway, path or patio, from area and depth. Runs on your device, [open source](https://github.com/KEithwy1030/gravel-calculator), not tested yet.
 - [Health Vietnam](https://healthvietnam.com/en/tools) - Clinical and nutrition calculators with the formula behind each result; the optional lab report scan uploads a photo. May send input to a server, shows ads, not tested yet.
 - [Mapshaper](https://mapshaper.org/) - Simplifies, edits and converts Shapefile, GeoJSON and TopoJSON. Runs on your device, [open source](https://github.com/mbloch/mapshaper), tested 2026-12-23.
 - [Overpass Turbo](https://overpass-turbo.eu/) - Queries OpenStreetMap and shows the result on a map. May send input to a server, [open source](https://github.com/tyrasd/overpass-turbo), tested 2026-12-23.
 - [RAWGraphs](https://app.rawgraphs.io/) - Makes less common chart types from a table you paste. Runs on your device, [open source](https://github.com/rawgraphs/rawgraphs-app), tested 2026-12-23.
 - [SQLite Viewer](https://inloop.github.io/sqlite-viewer/) - Opens a SQLite file and shows its tables. Runs on your device, [open source](https://github.com/inloop/sqlite-viewer), tested 2026-12-23.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Works out Whatnot seller fees, payout and break-even price by category and tier. Runs on your device, [open source](https://github.com/KEithwy1030/whatnot-fee-calculator), not tested yet.
 - [Zetrenoid](https://zetrenoid.com/) - Cleans, validates, merges and converts CSV, Excel, JSONL, Parquet and SQLite files; some tools run on the server. May send input to a server, not tested yet.
 
 ## For AI Agents

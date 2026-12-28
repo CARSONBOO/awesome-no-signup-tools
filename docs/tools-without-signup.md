@@ -15,6 +15,7 @@ All tools below did their main task without an account, an email address or a pa
 | [Bitwarden Password Generator](https://bitwarden.com/password-generator/) | Makes random passwords and passphrases. | yes |  |  | 2026-12-23 | ok |
 | [BrowserLeaks](https://browserleaks.com/) | Shows what your browser gives away, such as its canvas fingerprint. |  |  |  | 2026-12-23 | ok |
 | [Carbon](https://carbon.now.sh/) | Turns source code into a picture. |  | [yes](https://github.com/carbon-app/carbon) | yes | 2026-12-23 | ok |
+| [Color Matching Game Paint Mixer](https://colormatchinggame.io/paint-mixing-game) | Mixes six pigments with a 10-band Kubelka-Munk model and solves any Hex color into paint tube ratios in the browser. | yes |  |  | not yet | unchecked |
 | [Compiler Explorer](https://godbolt.org/) | Compiles code in many languages and shows the assembly. |  | [yes](https://github.com/compiler-explorer/compiler-explorer) |  | 2026-12-23 | ok |
 | [Crontab Guru](https://crontab.guru/) | Explains a cron schedule in plain English. | yes |  |  | 2026-12-23 | ok |
 | [CSS Gradient](https://cssgradient.io/) | Builds a gradient and gives you the CSS. | yes |  | yes | 2026-12-23 | ok |
@@ -32,6 +33,7 @@ All tools below did their main task without an account, an email address or a pa
 | [Get Waves](https://getwaves.io/) | Makes SVG waves for the edge of a page section. | yes |  |  | 2026-12-23 | ok |
 | [Go Playground](https://go.dev/play/) | Compiles and runs small Go programs. |  | [yes](https://github.com/golang/playground) |  | 2026-12-23 | ok |
 | [Graphviz Online](https://dreampuf.github.io/GraphvizOnline/) | Draws a graph from DOT text. | yes | [yes](https://github.com/dreampuf/GraphvizOnline) |  | 2026-12-23 | ok |
+| [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Tons, cubic yards and bags of gravel for a driveway, path or patio, from area and depth. | yes | [yes](https://github.com/KEithwy1030/gravel-calculator) |  | not yet | unchecked |
 | [Health Vietnam](https://healthvietnam.com/en/tools) | Clinical and nutrition calculators with the formula behind each result; the optional lab report scan uploads a photo. |  |  | yes | not yet | unchecked |
 | [IT Tools](https://it-tools.tech/) | Dozens of small tools for hashes, tokens, dates, encoders and converters. | yes | [yes](https://github.com/CorentinTh/it-tools) |  | 2026-12-23 | ok |
 | [jq Playground](https://play.jqlang.org/) | Runs a jq filter on your JSON. | yes | [yes](https://github.com/jqlang/playground) |  | 2026-12-23 | ok |
@@ -55,12 +57,15 @@ All tools below did their main task without an account, an email address or a pa
 | [Ray.so](https://ray.so/) | Turns code into a picture with a window frame and a background. |  | [yes](https://github.com/raycast/ray-so) |  | 2026-12-23 | ok |
 | [regex101](https://regex101.com/) | Tests a regular expression and explains each part of it. |  |  | yes | 2026-12-23 | ok |
 | [Rust Playground](https://play.rust-lang.org/) | Compiles and runs small Rust programs. |  | [yes](https://github.com/rust-lang/rust-playground) |  | 2026-12-23 | ok |
+| [ShutterSplit](https://kkm6744.github.io/shutter-split/) | Compares two images with a draggable divider and exports the comparison as an interactive HTML file that opens offline. | yes | [yes](https://github.com/kkm6744/shutter-split) |  | not yet | unchecked |
+| [Sofia Instagram Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) | Counts characters, hashtags and mentions against Instagram caption limits in the browser. | yes |  |  | not yet | unchecked |
 | [Song Maker](https://musiclab.chromeexperiments.com/Song-Maker/) | Plays a melody that you paint on a grid. | yes |  |  | 2026-12-23 | ok |
 | [SoundTestHQ Audio Quality Test](https://soundtesthq.com/audio-quality-test) | Analyzes local WAV/FLAC/MP3 files for peak dBFS, clipping, and FFT spectral cutoff in browser RAM, plus a blind listening quiz. | yes |  |  | not yet | unchecked |
 | [Sqlime](https://sqlime.org/) | Runs SQL on a SQLite database in the browser. | yes | [yes](https://github.com/nalgeon/sqlime) |  | 2026-12-23 | ok |
 | [SQLite Viewer](https://inloop.github.io/sqlite-viewer/) | Opens a SQLite file and shows its tables. | yes | [yes](https://github.com/inloop/sqlite-viewer) |  | 2026-12-23 | ok |
 | [Squoosh](https://squoosh.app/) | Compresses and converts an image, with the original and the result side by side. | yes | [yes](https://github.com/GoogleChromeLabs/squoosh) |  | 2026-12-23 | ok |
 | [StackEdit](https://stackedit.io/app) | Markdown editor with a live preview that keeps files in the browser. | yes | [yes](https://github.com/benweet/stackedit) |  | 2026-12-23 | ok |
+| [SteelFlow IFC to Excel](https://ultratechai.net/steelflow/ifc-to-excel/) | Turns an IFC model of a steel structure into an Excel list of profiles, lengths, counts and weights in the browser. | yes |  |  | not yet | unchecked |
 | [SVG Path Editor](https://yqnn.github.io/svg-path-editor/) | Edits an SVG path by dragging its points or changing its commands. | yes | [yes](https://github.com/Yqnn/svg-path-editor) |  | 2026-12-23 | ok |
 | [SVGOMG](https://jakearchibald.github.io/svgomg/) | Shrinks SVG files, with a switch for each optimization. | yes | [yes](https://github.com/jakearchibald/svgomg) |  | 2026-12-23 | ok |
 | [tldraw](https://www.tldraw.com/) | Whiteboard that opens at once; an account is only needed to share. |  |  |  | 2026-12-23 | ok |
@@ -70,5 +75,7 @@ All tools below did their main task without an account, an email address or a pa
 | [VERT](https://vert.sh/) | Converts images, audio and documents on your device; video goes to a server. |  | [yes](https://github.com/VERT-sh/VERT) |  | 2026-12-23 | ok |
 | [VirusTotal](https://www.virustotal.com/gui/home/upload) | Checks a file, link or domain with many antivirus engines. |  |  |  | 2026-12-23 | ok |
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) | Checks text and background colors against the WCAG contrast levels. | yes |  |  | 2026-12-23 | ok |
+| [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) | Works out Whatnot seller fees, payout and break-even price by category and tier. | yes | [yes](https://github.com/KEithwy1030/whatnot-fee-calculator) |  | not yet | unchecked |
+| [Workflow Export Checker](https://traqxsoftware.com/pipedream-workflows-shutdown) | Lists what each workflow in a Pipedream export needs before it can run somewhere else. | yes |  |  | not yet | unchecked |
 | [Wormhole](https://wormhole.app/) | Shares an encrypted file by link for up to a day. |  |  |  | 2026-12-23 | ok |
 | [Zetrenoid](https://zetrenoid.com/) | Cleans, validates, merges and converts CSV, Excel, JSONL, Parquet and SQLite files; some tools run on the server. |  |  |  | not yet | unchecked |

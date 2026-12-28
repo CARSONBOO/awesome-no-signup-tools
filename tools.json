@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 66,
+  "count": 73,
   "tools": [
     {
       "name": "ASCIIFlow",
@@ -127,6 +127,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Turns source code into a picture."
+    },
+    {
+      "name": "Color Matching Game Paint Mixer",
+      "url": "https://colormatchinggame.io/paint-mixing-game",
+      "category": "design",
+      "client_side": true,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Mixes six pigments with a 10-band Kubelka-Munk model and solves any Hex color into paint tube ratios in the browser."
     },
     {
       "name": "Compiler Explorer",
@@ -365,6 +379,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Draws a graph from DOT text."
+    },
+    {
+      "name": "Gravel Calculator",
+      "url": "https://gravel-calculator-six.vercel.app/",
+      "category": "math-maps",
+      "client_side": true,
+      "open_source": true,
+      "repo": "https://github.com/KEithwy1030/gravel-calculator",
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Tons, cubic yards and bags of gravel for a driveway, path or patio, from area and depth."
     },
     {
       "name": "Health Vietnam",
@@ -689,6 +717,34 @@
       "blurb": "Compiles and runs small Rust programs."
     },
     {
+      "name": "ShutterSplit",
+      "url": "https://kkm6744.github.io/shutter-split/",
+      "category": "images",
+      "client_side": true,
+      "open_source": true,
+      "repo": "https://github.com/kkm6744/shutter-split",
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Compares two images with a draggable divider and exports the comparison as an interactive HTML file that opens offline."
+    },
+    {
+      "name": "Sofia Instagram Counter",
+      "url": "https://www.sofia-post.com/en/tools/character-counter/instagram",
+      "category": "text",
+      "client_side": true,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Counts characters, hashtags and mentions against Instagram caption limits in the browser."
+    },
+    {
       "name": "Song Maker",
       "url": "https://musiclab.chromeexperiments.com/Song-Maker/",
       "category": "audio-video",
@@ -771,6 +827,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Markdown editor with a live preview that keeps files in the browser."
+    },
+    {
+      "name": "SteelFlow IFC to Excel",
+      "url": "https://ultratechai.net/steelflow/ifc-to-excel/",
+      "category": "pdf",
+      "client_side": true,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Turns an IFC model of a steel structure into an Excel list of profiles, lengths, counts and weights in the browser."
     },
     {
       "name": "SVG Path Editor",
@@ -897,6 +967,34 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Checks text and background colors against the WCAG contrast levels."
+    },
+    {
+      "name": "Whatnot Fee Calculator",
+      "url": "https://whatnot-fee-calculator-fawn.vercel.app/",
+      "category": "math-maps",
+      "client_side": true,
+      "open_source": true,
+      "repo": "https://github.com/KEithwy1030/whatnot-fee-calculator",
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Works out Whatnot seller fees, payout and break-even price by category and tier."
+    },
+    {
+      "name": "Workflow Export Checker",
+      "url": "https://traqxsoftware.com/pipedream-workflows-shutdown",
+      "category": "code",
+      "client_side": true,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Lists what each workflow in a Pipedream export needs before it can run somewhere else."
     },
     {
       "name": "Wormhole",
