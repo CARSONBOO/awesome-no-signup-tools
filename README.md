@@ -13,7 +13,7 @@ Open the page, do the job, close the tab. Each entry says whether the tool runs 
 
 Rules: free, works without an account or paywall, one entry per domain, no affiliate links. We test every tool by hand and review green pull requests within 48 hours. AI agents: read `AGENTS.md` first.
 
-**64 tools**, 38 of them run on your device. Links last checked on 2026-12-23.
+**66 tools**, 38 of them run on your device. Links last checked on 2026-12-23.
 
 ## Contents
 
@@ -140,10 +140,12 @@ Plot functions, open data files and draw on maps.
 
 - [Desmos Graphing Calculator](https://www.desmos.com/calculator) - Draws graphs of functions and tables. Runs on your device, tested 2026-12-23.
 - [GeoGebra Calculator](https://www.geogebra.org/calculator) - Algebra, geometry, 3D and statistics in one calculator. Runs on your device, shows ads, tested 2026-12-23.
+- [Health Vietnam](https://healthvietnam.com/en/tools) - Clinical and nutrition calculators with the formula behind each result; the optional lab report scan uploads a photo. May send input to a server, shows ads, not tested yet.
 - [Mapshaper](https://mapshaper.org/) - Simplifies, edits and converts Shapefile, GeoJSON and TopoJSON. Runs on your device, [open source](https://github.com/mbloch/mapshaper), tested 2026-12-23.
 - [Overpass Turbo](https://overpass-turbo.eu/) - Queries OpenStreetMap and shows the result on a map. May send input to a server, [open source](https://github.com/tyrasd/overpass-turbo), tested 2026-12-23.
 - [RAWGraphs](https://app.rawgraphs.io/) - Makes less common chart types from a table you paste. Runs on your device, [open source](https://github.com/rawgraphs/rawgraphs-app), tested 2026-12-23.
 - [SQLite Viewer](https://inloop.github.io/sqlite-viewer/) - Opens a SQLite file and shows its tables. Runs on your device, [open source](https://github.com/inloop/sqlite-viewer), tested 2026-12-23.
+- [Zetrenoid](https://zetrenoid.com/) - Cleans, validates, merges and converts CSV, Excel, JSONL, Parquet and SQLite files; some tools run on the server. May send input to a server, not tested yet.
 
 ## For AI Agents
 

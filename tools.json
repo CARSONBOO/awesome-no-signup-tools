@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 64,
+  "count": 66,
   "tools": [
     {
       "name": "ASCIIFlow",
@@ -365,6 +365,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Draws a graph from DOT text."
+    },
+    {
+      "name": "Health Vietnam",
+      "url": "https://healthvietnam.com/en/tools",
+      "category": "math-maps",
+      "client_side": false,
+      "open_source": false,
+      "repo": null,
+      "ads": true,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Clinical and nutrition calculators with the formula behind each result; the optional lab report scan uploads a photo."
     },
     {
       "name": "IT Tools",
@@ -897,6 +911,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Shares an encrypted file by link for up to a day."
+    },
+    {
+      "name": "Zetrenoid",
+      "url": "https://zetrenoid.com/",
+      "category": "math-maps",
+      "client_side": false,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-23",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Cleans, validates, merges and converts CSV, Excel, JSONL, Parquet and SQLite files; some tools run on the server."
     }
   ]
 }

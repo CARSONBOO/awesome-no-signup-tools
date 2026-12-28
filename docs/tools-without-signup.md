@@ -32,6 +32,7 @@ All tools below did their main task without an account, an email address or a pa
 | [Get Waves](https://getwaves.io/) | Makes SVG waves for the edge of a page section. | yes |  |  | 2026-12-23 | ok |
 | [Go Playground](https://go.dev/play/) | Compiles and runs small Go programs. |  | [yes](https://github.com/golang/playground) |  | 2026-12-23 | ok |
 | [Graphviz Online](https://dreampuf.github.io/GraphvizOnline/) | Draws a graph from DOT text. | yes | [yes](https://github.com/dreampuf/GraphvizOnline) |  | 2026-12-23 | ok |
+| [Health Vietnam](https://healthvietnam.com/en/tools) | Clinical and nutrition calculators with the formula behind each result; the optional lab report scan uploads a photo. |  |  | yes | not yet | unchecked |
 | [IT Tools](https://it-tools.tech/) | Dozens of small tools for hashes, tokens, dates, encoders and converters. | yes | [yes](https://github.com/CorentinTh/it-tools) |  | 2026-12-23 | ok |
 | [jq Playground](https://play.jqlang.org/) | Runs a jq filter on your JSON. | yes | [yes](https://github.com/jqlang/playground) |  | 2026-12-23 | ok |
 | [JS Paint](https://jspaint.app/) | A copy of the classic MS Paint. | yes | [yes](https://github.com/1j01/jspaint) |  | 2026-12-23 | ok |
@@ -70,3 +71,4 @@ All tools below did their main task without an account, an email address or a pa
 | [VirusTotal](https://www.virustotal.com/gui/home/upload) | Checks a file, link or domain with many antivirus engines. |  |  |  | 2026-12-23 | ok |
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) | Checks text and background colors against the WCAG contrast levels. | yes |  |  | 2026-12-23 | ok |
 | [Wormhole](https://wormhole.app/) | Shares an encrypted file by link for up to a day. |  |  |  | 2026-12-23 | ok |
+| [Zetrenoid](https://zetrenoid.com/) | Cleans, validates, merges and converts CSV, Excel, JSONL, Parquet and SQLite files; some tools run on the server. |  |  |  | not yet | unchecked |
