@@ -1,0 +1,8 @@
+name = "Sofia Instagram Counter"
+url = "https://www.sofia-post.com/en/tools/character-counter/instagram"
+category = "text"
+blurb = "Counts characters, hashtags and mentions against Instagram caption limits in the browser."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
