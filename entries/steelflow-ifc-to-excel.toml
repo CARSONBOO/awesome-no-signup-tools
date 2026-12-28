@@ -1,0 +1,8 @@
+name = "SteelFlow IFC to Excel"
+url = "https://ultratechai.net/steelflow/ifc-to-excel/"
+category = "pdf"
+blurb = "Turns an IFC model of a steel structure into an Excel list of profiles, lengths, counts and weights in the browser."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
