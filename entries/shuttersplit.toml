@@ -1,0 +1,9 @@
+name = "ShutterSplit"
+url = "https://kkm6744.github.io/shutter-split/"
+category = "images"
+blurb = "Compares two images with a draggable divider and exports the comparison as an interactive HTML file that opens offline."
+client_side = true
+open_source = true
+repo = "https://github.com/kkm6744/shutter-split"
+ads = false
+maintainer = false
