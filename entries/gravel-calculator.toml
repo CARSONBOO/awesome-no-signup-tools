@@ -1,0 +1,9 @@
+name = "Gravel Calculator"
+url = "https://gravel-calculator-six.vercel.app/"
+category = "math-maps"
+blurb = "Tons, cubic yards and bags of gravel for a driveway, path or patio, from area and depth."
+client_side = true
+open_source = true
+repo = "https://github.com/KEithwy1030/gravel-calculator"
+ads = false
+maintainer = false
