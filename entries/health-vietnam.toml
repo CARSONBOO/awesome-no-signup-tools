@@ -1,8 +1,8 @@
 name = "Health Vietnam"
-url = "https://healthvietnam.com/"
+url = "https://healthvietnam.com/en/tools"
 category = "math-maps"
-blurb = "Browser-private clinical calculators, evidence-based health quizzes, and medical directory without login or PHI upload."
-client_side = true
+blurb = "Clinical and nutrition calculators with the formula behind each result; the optional lab report scan uploads a photo."
+client_side = false
 open_source = false
 ads = true
 maintainer = false
