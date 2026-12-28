@@ -1,0 +1,9 @@
+name = "Whatnot Fee Calculator"
+url = "https://whatnot-fee-calculator-fawn.vercel.app/"
+category = "math-maps"
+blurb = "Works out Whatnot seller fees, payout and break-even price by category and tier."
+client_side = true
+open_source = true
+repo = "https://github.com/KEithwy1030/whatnot-fee-calculator"
+ads = false
+maintainer = false
