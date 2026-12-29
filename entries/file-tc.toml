@@ -1,0 +1,7 @@
+name = "file.tc"
+url = "https://www.file.tc/"
+category = "text"
+blurb = "Sends texts and links between two browsers with a short code, also across different networks, and receives files."
+client_side = false
+open_source = false
+ads = false
