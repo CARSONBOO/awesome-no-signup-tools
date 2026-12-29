@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 73,
+  "count": 75,
   "tools": [
     {
       "name": "ASCIIFlow",
@@ -311,6 +311,20 @@
       "blurb": "Explains each part of a shell command from its manual page."
     },
     {
+      "name": "file.tc",
+      "url": "https://www.file.tc/",
+      "category": "text",
+      "client_side": false,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-28",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Sends texts and links between two browsers with a short code, also across different networks, and receives files."
+    },
+    {
       "name": "FilePizza",
       "url": "https://file.pizza/",
       "category": "text",
@@ -547,6 +561,20 @@
       "health": "ok",
       "maintainer": false,
       "blurb": "Shows the rendered page next to your Markdown."
+    },
+    {
+      "name": "Matum Tools",
+      "url": "https://matumlabs.com/tools/",
+      "category": "pdf",
+      "client_side": true,
+      "open_source": false,
+      "repo": null,
+      "ads": false,
+      "tested": null,
+      "checked": "2026-12-28",
+      "health": "unchecked",
+      "maintainer": false,
+      "blurb": "Writes invoices as PDF with the payment code for the payee's country; also VAT, IBAN and QR code tools."
     },
     {
       "name": "Mermaid Live Editor",

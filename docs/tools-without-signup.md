@@ -28,6 +28,7 @@ All tools below did their main task without an account, an email address or a pa
 | [DuckDB Shell](https://shell.duckdb.org/) | Runs DuckDB in the browser, also on your own CSV and Parquet files. | yes | [yes](https://github.com/duckdb/duckdb-wasm) |  | 2026-12-23 | ok |
 | [Excalidraw](https://excalidraw.com/) | Whiteboard with a hand-drawn look for sketches and diagrams. | yes | [yes](https://github.com/excalidraw/excalidraw) |  | 2026-12-23 | ok |
 | [explainshell](https://explainshell.com/) | Explains each part of a shell command from its manual page. |  | [yes](https://github.com/idank/explainshell) |  | 2026-12-23 | ok |
+| [file.tc](https://www.file.tc/) | Sends texts and links between two browsers with a short code, also across different networks, and receives files. |  |  |  | not yet | unchecked |
 | [FilePizza](https://file.pizza/) | Sends a file from your open browser tab to another one by link. |  | [yes](https://github.com/kern/filepizza) |  | 2026-12-23 | ok |
 | [GeoGebra Calculator](https://www.geogebra.org/calculator) | Algebra, geometry, 3D and statistics in one calculator. | yes |  | yes | 2026-12-23 | ok |
 | [Get Waves](https://getwaves.io/) | Makes SVG waves for the edge of a page section. | yes |  |  | 2026-12-23 | ok |
@@ -45,6 +46,7 @@ All tools below did their main task without an account, an email address or a pa
 | [LocalModel.fit](https://localmodel.kasumi-lab.duckdns.org/) | Free calculator that checks whether an open-weight model fits your machine, with memory breakdowns and shareable fit cards. |  |  |  | not yet | ok |
 | [Mapshaper](https://mapshaper.org/) | Simplifies, edits and converts Shapefile, GeoJSON and TopoJSON. | yes | [yes](https://github.com/mbloch/mapshaper) |  | 2026-12-23 | ok |
 | [Markdown Live Preview](https://markdownlivepreview.com/) | Shows the rendered page next to your Markdown. | yes | [yes](https://github.com/tanabe/markdown-live-preview) |  | 2026-12-23 | ok |
+| [Matum Tools](https://matumlabs.com/tools/) | Writes invoices as PDF with the payment code for the payee's country; also VAT, IBAN and QR code tools. | yes |  |  | not yet | unchecked |
 | [Mermaid Live Editor](https://mermaid.live/) | Turns Mermaid text into a diagram while you type. | yes | [yes](https://github.com/mermaid-js/mermaid-live-editor) |  | 2026-12-23 | ok |
 | [miniPaint](https://viliusle.github.io/miniPaint/) | Image editor with layers, filters and the usual drawing tools. | yes | [yes](https://github.com/viliusle/miniPaint) |  | 2026-12-23 | ok |
 | [OKLCH Color Picker](https://oklch.com/) | Picks a color in the OKLCH space and converts it to other formats. | yes | [yes](https://github.com/evilmartians/oklch-picker) |  | 2026-12-23 | ok |

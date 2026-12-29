@@ -13,7 +13,7 @@ Open the page, do the job, close the tab. Each entry says whether the tool runs 
 
 Rules: free, works without an account or paywall, one entry per domain, no affiliate links. We test every tool by hand and review green pull requests within 48 hours. AI agents: read `AGENTS.md` first.
 
-**73 tools**, 45 of them run on your device. Links last checked on 2026-12-28.
+**75 tools**, 46 of them run on your device. Links last checked on 2026-12-28.
 
 ## Contents
 
@@ -47,6 +47,7 @@ Draw, edit and shrink pictures and icons.
 Open, merge, split and convert files.
 
 - [BentoPDF](https://www.bentopdf.com/) - Merges, splits, compresses and converts PDF files on your device. Runs on your device, [open source](https://github.com/alam00000/bentopdf), tested 2026-12-23.
+- [Matum Tools](https://matumlabs.com/tools/) - Writes invoices as PDF with the payment code for the payee's country; also VAT, IBAN and QR code tools. Runs on your device, not tested yet.
 - [PDF.js Viewer](https://mozilla.github.io/pdf.js/web/viewer.html) - Opens a PDF file from your computer in the browser. Runs on your device, [open source](https://github.com/mozilla/pdf.js), tested 2026-12-23.
 - [SteelFlow IFC to Excel](https://ultratechai.net/steelflow/ifc-to-excel/) - Turns an IFC model of a steel structure into an Excel list of profiles, lengths, counts and weights in the browser. Runs on your device, not tested yet.
 - [VERT](https://vert.sh/) - Converts images, audio and documents on your device; video goes to a server. May send input to a server, [open source](https://github.com/VERT-sh/VERT), tested 2026-12-23.
@@ -101,6 +102,7 @@ Write Markdown, compare texts and send files.
 
 - [Diffchecker](https://www.diffchecker.com/) - Compares two texts, images or documents. May send input to a server, tested 2026-12-23.
 - [Dillinger](https://dillinger.io/) - Markdown editor with a live preview and export. May send input to a server, [open source](https://github.com/joemccann/dillinger), tested 2026-12-23.
+- [file.tc](https://www.file.tc/) - Sends texts and links between two browsers with a short code, also across different networks, and receives files. May send input to a server, not tested yet.
 - [FilePizza](https://file.pizza/) - Sends a file from your open browser tab to another one by link. May send input to a server, [open source](https://github.com/kern/filepizza), tested 2026-12-23.
 - [LanguageTool](https://languagetool.org/) - Checks grammar and spelling in many languages. May send input to a server, [open source](https://github.com/languagetool-org/languagetool), tested 2026-12-23.
 - [Markdown Live Preview](https://markdownlivepreview.com/) - Shows the rendered page next to your Markdown. Runs on your device, [open source](https://github.com/tanabe/markdown-live-preview), tested 2026-12-23.
