@@ -1,0 +1,8 @@
+name = "Five Buck Shop Bank CSV Categorizer"
+url = "https://five-buck-shop.pages.dev/"
+category = "math-maps"
+blurb = "Sorts up to 15 bank CSV transactions into 2026 Schedule C categories in the browser."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
